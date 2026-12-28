@@ -1,0 +1,9 @@
+{
+	"id": "plain-text-editor",
+	"name": "Plain Text Editor",
+	"version": "1.1.0",
+	"minAppVersion": "1.13.0",
+	"description": "Edit plain text files in a minimal editor that provides optional line numbers.",
+	"author": "David Enderson",
+	"isDesktopOnly": false
+}

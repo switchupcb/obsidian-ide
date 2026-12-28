@@ -1,0 +1,11 @@
+{
+  "sLineEnding": "lf",
+  "bShowLineNumbers": false,
+  "sFont": "monospace",
+  "oFileFonts": {},
+  "sSpellcheck": "follow",
+  "bAutocorrect": false,
+  "bAutocapitalize": false,
+  "bInlinePredictions": false,
+  "sExtensions": "txt, js, mjs, json, csv"
+}
