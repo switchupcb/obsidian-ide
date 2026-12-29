@@ -3,6 +3,7 @@
     "aliases": "aliases",
     "cssclasses": "multitext",
     "tags": "tags",
-    "files": "multitext"
+    "files": "multitext",
+    "path-sync-templater": "multitext"
   }
 }
